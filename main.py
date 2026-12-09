@@ -1,7 +1,7 @@
 from pathlib import Path
 
 LINE = (
-    'Every Sunday I hand you your Screen Time report like a doctor with bad news, '
+    'Every Sunday I hand you your Screen Time report like a doctor with a 9-hour-a-day diagnosis, '
     'and every Sunday you whisper "that can\'t be right" and open TikTok to cope.'
 )
 
